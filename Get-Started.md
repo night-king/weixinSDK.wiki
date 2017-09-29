@@ -2,7 +2,7 @@
 
 (1)直接下载ZIP包: [点击下载](https://github.com/night-king/weixinSDK/archive/master.zip)
 
-(2)Git “clone https://github.com/night-king/weixinSDK”
+(2)Git “ clone https://github.com/night-king/weixinSDK ”
 
 
 **2.打开解决方案“WeixinSDK.sln”：**
